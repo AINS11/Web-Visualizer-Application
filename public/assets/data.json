@@ -1,0 +1,391 @@
+{
+    "TYPE": "DATAinfo",
+    "VERAION": "1.2.2.3",
+    "Data": {
+        "ROWSHEAD": [
+            {
+                "COLS": [
+                    {
+                        "NAME": "PARAMETER"
+                    },
+                    {
+                        "NAME": "VALUE"
+                    },
+                    {
+                        "NAME": "UNIT"
+                    }
+                ]
+            }
+        ],
+        "ROWS": [
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "BF TOP PRESS",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": true,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": 1,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "bar g",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "BF TOP TEMP",
+                        "COLOR": "yellow",
+                        "EFFECT": true,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "Deg C",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "STOCK LINE LEVEL",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "Meter",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "MG HYD SYS PRESS",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": 1,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "bar g",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "RAMMING PRESS",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "bar g",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "HOT METAL TEMP",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "Deg C",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "SGP1 SCREW SPEED",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "RPM",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            },
+            {
+                "COLS": [
+                    {
+                        "INDEX": 0,
+                        "NAME": "SGP1 HYD SYS PRESS",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 1,
+                        "NAME": "0000",
+                        "COLOR": "#FF3131",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    },
+                    {
+                        "INDEX": 2,
+                        "NAME": "bar g",
+                        "COLOR": "yellow",
+                        "EFFECT": false,
+                        "SYMBOLS": [
+                            {
+                                "DISPLAY": null,
+                                "DEGREE_CELCIUS": "℃",
+                                "DEGREE_FAHRENHEIT": "℉"
+                            }
+                        ],
+                        "FONTSIZE": "10px"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "FRAME_HEIGHT": "192px",
+    "FRAME_WIDTH": "320px",
+    "FRAME_POS_X": 56,
+    "FRAME_POS_Y": 54,
+    "FRAME_TEMPLETE": null,
+    "FRAMEBODY": [
+        {
+            "DISPLAY": "OFF",
+            "BGCOLOR": "black",
+            "URL": "..\/storage\/files\/321018ad-487c-4e89-a133-40bbdd0edf35\/317098_adapted_landscape_1280x1280.jpg"
+        }
+    ],
+    "DATA_BINDING": {
+        "SERVICE_TYPE": "AJAX",
+        "SERVICE_DATA_URL": "..\/data.json",
+        "REFRESH_INTERVAL": 1000,
+        "DATA_FLIP":1000
+    },
+    "FRAME_HEADER": [
+        {
+            "DATE": "false",
+            "TIME": "true",
+            "NAME": {
+                "TITLE": "Temperature",
+                "SIZE": "10px",
+                "COLOR": "white",
+                "FRAME_POS_X": "4pc",
+                "FRAME_POS_Y": " ",
+                "POSITION": "center"
+            },
+            "FONT": "sans-serif",
+            "COLOR": "grey",
+            "LOGO_URL": "..\/storage\/files\/321018ad-487c-4e89-a133-40bbdd0edf35\/Screenshot (4).png",
+            "SHADOW": "true"
+        }
+    ],
+    "FRAME_FOOTER": [
+        {
+            "NAME": "",
+            "FONT": "sans-serif",
+            "COLOR": "#215B94",
+            "SIZE": "10px",
+            "SHADOW": "true",
+            "SCROLLAMT": "7",
+            "LOGO_URL": ".\/logo.png",
+            "MARQUEE": {
+                "START": "false",
+                "BLINK": "true"
+            }
+        }   
+    ],
+    "TABLE": {
+        "T_TYPE": "TableInfo",
+        "T_ROWS": 6,
+        "T_COLS": 4,
+        "SIZE": "9px",
+        "TABLECOLOR": "black",
+        "SHADOW": "true",
+        "FONT": "sans-serif",
+        "BGCOLOR": "black",
+        "FONTCOLOR": "white",
+        "T_HEADER": {
+            "SIZE": "12px",
+            "COLOR": "white"
+        }
+    }
+}

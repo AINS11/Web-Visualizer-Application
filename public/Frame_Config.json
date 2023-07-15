@@ -1,0 +1,101 @@
+{
+  "FRAME_HEIGHT" : "320px",
+  "FRAME_WIDTH" : "192px",
+  "FRAME_POS_X" : 0,
+  "FRAME_POS_Y" : 0,
+
+  "FRAME_TEMPLETE" : "0",
+  "FRAMEBODY": [
+    {
+      "DISPLAY":"ON",
+      "BGCOLOR":"#144960",
+      "URL":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoiywN8XusWXfOY68vXske9cmE7RlgFH3g8g&usqp=CAU"
+    }
+  ],
+  "DATA_BINDING" :
+  {
+    "SERVICE_TYPE" : "AJAX",
+    "SERVICE_DATA_URL" : "./data.json",
+    "REFRESH_INTERVAL" : 2
+  },
+  "FRAME_HEADER" : [
+    {
+      "DATE":"false",
+      "TIME":"true",
+      "NAME" : {
+        "SIZE":"12px",
+        "COLOR":"#2E84A9",
+        "FRAME_POS_X" : "4px",
+        "FRAME_POS_Y" : " ",
+        "POSITION":"center"
+      },
+      "FONT" : "sans-serif" ,
+      "COLOR" : "#144960",
+      "LOGO_URL" : "./logo.png",
+      "SHADOW":"true"
+    }
+  ],
+  "FRAME_FOOTER" : [
+    {
+      "NAME" :"VertAxis",
+      "FONT" : "  sans-serif ",
+      "COLOR" : "#215B94",
+      "SIZE":"12px",
+      "SHADOW":"true",
+      "SCROLLAMT":"7",
+      "LOGO_URL" : "./logo.png",
+      "MARQUEE":[
+        {
+          "START":"true",
+          "BLINK":"true"
+        }
+      ]
+    }
+  ],
+
+   "TABLE" :
+     {
+       "T_TYPE" : "TableInfo",
+       "T_ROWS" : 3,
+       "T_COLS" : 3,
+       "SIZE" : "10px",
+       "TABLECOLOR" : "#215B94",
+       "SHADOW":"true",
+       "FONT" : "sans-serif",
+       "BGCOLOR":"#1C81AC",
+       "T_HEADER" : [
+         {
+           "INDEX" : 0,
+           "NAME" : "Parameter",
+           "SIZE" : "12px",
+           "COLOR" : "white"
+         },
+         {
+           "INDEX" : 1,
+           "NAME" : "Value",
+           "SIZE" : "12px",
+           "COLOR" : "white"
+         },
+         {
+           "INDEX" : 2,
+           "NAME" : "Unit",
+           "SIZE" : "12px",
+           "COLOR" : "white"
+         },
+         {
+           "INDEX" : 3,
+           "NAME" : "A4",
+           "SIZE" : "12px",
+           "COLOR" : "white"
+         },
+         {
+          "INDEX" : 4,
+          "NAME" : "A5",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        }
+
+       ]
+
+     }
+}

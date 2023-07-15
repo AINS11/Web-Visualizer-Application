@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+	<TYPE>DATAinfo Kedar</TYPE>
+	<VERAION>1.2.1.3</VERAION>
+	<Data>
+		<ROWS>
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>55.300</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>524.36</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+	
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>26.620</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>125.00</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>1:54:25</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>12</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>13px</FONTSIZE>
+				<COLOR>red</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>true</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>true</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>true</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>true</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+
+			<COLS>
+				<INDEX>0</INDEX>
+				<NAME>0.0000</NAME>
+				<BLINK>false</BLINK>
+				<FONTSIZE>10px</FONTSIZE>
+				<COLOR>green</COLOR>
+			</COLS>
+		</ROWS>
+	</Data>
+</root>

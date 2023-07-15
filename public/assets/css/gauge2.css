@@ -1,0 +1,107 @@
+:root{
+  --grey:rgb(34,48,64);
+  --blue:rgb(0,122,253);
+  --green:rgb(6,215,108);
+  --white:rgb(253,252,252);
+}
+
+*{
+margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  background-color: var(--grey);
+  justify-content: center;
+
+}
+.gauge{
+  position: absolute;
+  width: 80%;
+  height: 80%;
+}
+.progress{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: .1rem solid var(--white);
+  border-bottom: .1rem solid var(--grey);
+  border-radius: 50%;
+  outline: .2rem solid var(--white);
+  outline-offset: .4rem;
+  overflow: hidden;
+}
+.progress::before{
+  position: absolute;
+  content: '';
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 80%;
+  height: 80%;
+  background-color: var(--grey);
+  border-radius: 50%;
+  z-index: 200;
+}
+.progress::after{
+  position: absolute;
+  content: '';
+  top: 50%;
+  width: 100%;
+  height: 50%;
+  background-color: var(--grey);
+}
+.bar{
+
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background-color: var(--green);
+  transform: rotate(0.0turn);
+  transform-origin: center right;
+  animation: rotate 1s ease-out;
+}
+
+.needle{
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  
+  background-color: var(--white)!important;
+  clip-path: polygon(50% 0,50% 0, 52% 100%, 48% 100%);
+  transform-origin: bottom center;
+  transform: rotate(0.0turn);
+  animation: rotate 1s ease-out;
+  z-index: 300;
+}
+.msg{
+  position: absolute;
+  width: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+  top: 60%;
+  left: 35%;
+  color: var(--white);
+  z-index: 300;
+}
+.meter{
+  position: absolute;
+  width: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+  top: 78%;
+  left: 42%;
+  color: var(--white);
+  z-index: 300;
+}
+
+@keyframes rotate{
+  0%{
+    background-color: var(--green);
+    transform: rotate(-90deg);
+  }
+  50%{
+    background-color: var(--orange);
+  }
+}

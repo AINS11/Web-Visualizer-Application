@@ -1,0 +1,113 @@
+{
+    "TYPE": "DATAinfo Kedar",
+    "VERAION": "1.2.1.3",
+    "Data": {
+      "ROWS": [
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP1",
+              "VALUE": 54,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP2",
+              "VALUE": 15,
+              "UNIT": "PPM",
+              "BLINK": true,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP3",
+              "VALUE": 34,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "red"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP4",
+              "VALUE": 34,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP5",
+              "VALUE": 34,
+              "UNIT": "PPM",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "red"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP6",
+              "VALUE": 21,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP7",
+              "VALUE": 34,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        },
+        {
+          "COLS": [
+            {
+              "INDEX": 0,
+              "NAME": "SOP8",
+              "VALUE": 34,
+              "UNIT": "ug/m3",
+              "BLINK": false,
+              "FONTSIZE": "10px",
+              "COLOR": "green"
+            }
+          ]
+        }
+      ]
+    }
+  }
+  

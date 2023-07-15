@@ -1,0 +1,68 @@
+{
+    "FRAME_HEIGHT": "192px",
+    "FRAME_WIDTH": "320px",
+    "FRAME_POS_X": 0,
+    "FRAME_POS_Y": 0,
+  
+    "FRAME_TEMPLETE": "0",
+    "FRAMEBODY": [
+      {
+        "DISPLAY": "OFF",
+        "BGCOLOR": "#0A4960",
+        "URL": "./img1.jpg"
+      }
+    ],
+    "DATA_BINDING": {
+      "SERVICE_TYPE": "AJAX",
+      "SERVICE_DATA_URL": "./data3.json",
+      "REFRESH_INTERVAL": 1,
+      "DATA_FLIP":1
+    },
+    "FRAME_HEADER": [
+      {
+        "DATE": "true",
+        "TIME": "true",
+        "NAME": {
+          "SIZE": "14px",
+          "COLOR": "yellow",
+          "FRAME_POS_X": "25%",
+          "FRAME_POS_Y": "0%",
+          "POSITION": "center"
+        },
+        "FONT": "sans-serif",
+        "COLOR": "none",
+        "LOGO_URL": "./logo.png",
+        "SHADOW": "true"
+      }
+    ],
+    "FRAME_FOOTER": [
+      {
+        "NAME": "VertAxis",
+        "FONT": "  sans-serif ",
+        "COLOR": "#215B94",
+        "SIZE": "12px",
+        "SHADOW": "true",
+        "SCROLLAMT": "7",
+        "LOGO_URL": "./logo.png",
+        "MARQUEE": [
+          {
+            "START": "true",
+            "BLINK": "true"
+          }
+        ]
+      }
+    ],
+  
+    "TABLE": {
+      "T_TYPE": "TableInfo",
+      "T_ROWS": 3,
+      "T_COLS": 1,
+      "SIZE": "20px",
+      "TABLECOLOR": "none",
+      "SHADOW": "true",
+      "FONT": "sans-serif",
+      "BGCOLOR": "#1C81AC",
+      "T_HEADER": []
+    }
+  }
+  

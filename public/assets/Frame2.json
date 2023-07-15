@@ -1,0 +1,216 @@
+{
+  "FRAME_HEIGHT" : "192px",
+  "FRAME_WIDTH" : "320px",
+  "FRAME_POS_X" : 0,
+  "FRAME_POS_Y" : 0,
+
+  "FRAME_TEMPLETE" : "0",
+  "FRAMEBODY": [
+    {
+      "DISPLAY":"OFF",
+      "BGCOLOR":"black",
+      "URL":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoiywN8XusWXfOY68vXske9cmE7RlgFH3g8g&usqp=CAU"
+    }
+  ],
+  "DATA_BINDING" :
+  {
+    "SERVICE_TYPE" : "AJAX",
+    "SERVICE_DATA_URL" :"..\/api\/Show\/Data_Service_Info\/2\/1\/1",
+    "REFRESH_INTERVAL": 1,
+    "DATA_FLIP":1
+  },
+  "FRAME_HEADER" : [
+    {
+      "DATE":"true",
+      "TIME":"true",
+      "NAME" : {
+        "SIZE":"14px",
+        "COLOR":"yellow",
+        "FRAME_POS_X" :"0px",
+        "FRAME_POS_Y" :"0px",
+        "POSITION":"center"
+      },
+      "FONT" : "sans-serif" ,
+      "COLOR" : "black",
+      "LOGO_URL" :"./logo.png",
+      "SHADOW":"true"
+    }
+  ],
+  "FRAME_FOOTER" : [
+    {
+      "NAME" :"VertAxis",
+      "FONT" : "  sans-serif ",
+      "COLOR" : "#215B94",
+      "SIZE":"12px",
+      "SHADOW":"true",
+      "SCROLLAMT":"7",
+      "LOGO_URL" : "./logo.png",
+      "MARQUEE":[
+        {
+          "START":"true",
+          "BLINK":"true"
+        }
+      ]
+    }
+  ],
+
+   "TABLE" :
+     {
+       "T_TYPE" : "TableInfo",
+       "T_ROWS" : 4,
+       "T_COLS" : 6,
+       "SIZE" : "15px",
+       "TABLECOLOR" :"white",
+       "SHADOW":"true",
+       "FONT" : "sans-serif",
+       "BGCOLOR":"#1C81AC",
+       "T_HEADER" : [
+         {
+           "INDEX" : 0,
+           "NAME" : "LADLE WEIGHT(Ton)",
+           "SIZE" : "13px", 
+           "COLOR" : "black"
+         },
+         {
+           "INDEX" : 1,
+           "NAME" : "TUNDISH WEIGHT(Ton)",
+           "SIZE" : "13px",
+           "COLOR" : "black"
+         },
+         {
+           "INDEX" : 2,
+           "NAME" : "TUNDISH TEMP.(C)",
+           "SIZE" : "13px",
+           "COLOR" : "black"
+         },
+         {
+           "INDEX" : 3,
+           "NAME" : "AV. CAST SPEED",
+           "SIZE" : "13px",
+           "COLOR" : "black"
+         },
+         {
+          "INDEX" : 4,
+          "NAME" : "REMAINING CAST TIME",
+          "SIZE" : "13px", 
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 5,
+          "NAME" : "HEAT SEQUENCE",
+          "SIZE" : "13px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 6,
+          "NAME" : "%Ni",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 7,
+          "NAME" : "%MO",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 8,
+          "NAME" : "%CU",
+          "SIZE" : "12px", 
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 9,
+          "NAME" : "%AI",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 10,
+          "NAME" : "%V",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 11,
+          "NAME" : "%N",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 12,
+          "NAME" : "%W",
+          "SIZE" : "12px", 
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 13,
+          "NAME" : "%Co",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 14,
+          "NAME" : "%NB",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 15,
+          "NAME" : "%Ti",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 16,
+          "NAME" : "%B",
+          "SIZE" : "12px", 
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 17,
+          "NAME" : "%Sn",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 18,
+          "NAME" : "%PB",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 19,
+          "NAME" : "%SB",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 20,
+          "NAME" : "%Ta",
+          "SIZE" : "12px", 
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 21,
+          "NAME" : "%Bi",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 22,
+          "NAME" : "%Ca",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        },
+        {
+          "INDEX" : 23,
+          "NAME" : "%Mg",
+          "SIZE" : "12px",
+          "COLOR" : "white"
+        }
+
+       ]
+
+     }
+}
