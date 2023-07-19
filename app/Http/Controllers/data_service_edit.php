@@ -41,7 +41,7 @@ class data_service_edit extends Controller
     }
 
     public function update(Request $request, $did)
-    {
+    {   
         $input = Data_Service_Master_tbl::find($did);
         $input->Company_ID = $request->input('Company_ID');
         $input->Service_Name = $request->input('Service_Name');
@@ -52,7 +52,10 @@ class data_service_edit extends Controller
 
             $xmldata = simplexml_load_string($request->input('Service_Data'));
             $jsonArray = $this->XML($xmldata);
-            // dd(json_encode($jsonArray, JSON_PRETTY_PRINT));
+            // $data=file_get_contents("./assets/")
+            
+
+            // dd($jsonArray["Data"]["ROWS"]["COLS"][0]);
             $input->Service_Data = json_encode($jsonArray, JSON_PRETTY_PRINT);
         } else {
             $input->Service_Data = $request->input('Service_Data');

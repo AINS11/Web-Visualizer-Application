@@ -6,13 +6,22 @@
             {
                 "COLS": [
                     {
-                        "NAME": "PARAMETER"
+                        "NAME": "PARAMETER",
+                        "COLOR":"yellow",
+                        "SIZE":"12px",
+                        "BGCOLOR":"red"
                     },
                     {
-                        "NAME": "VALUE"
+                        "NAME": "VALUE",
+                        "COLOR":"yellow",
+                        "SIZE":"12px",
+                        "BGCOLOR":"red"
                     },
                     {
-                        "NAME": "UNIT"
+                        "NAME": "UNIT",
+                        "COLOR":"yellow",
+                        "SIZE":"12px",
+                        "BGCOLOR":"red"
                     }
                 ]
             }

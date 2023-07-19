@@ -86,6 +86,15 @@
         <hr class="mt-1 w-50 ">
 
         <div class="row mt-4 mb-3">
+            <div class="col-sm">
+                <label for="Page_Header">Page Head</label>
+                <select name="Page_Header" id="Page_Header" class="form-control form-control-sm">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+
+
             @if(empty($page[0]->Page_Header_Name))
             <div class="col-sm">
                 <label for="Page_Header_Name">Page Header Name</label>
